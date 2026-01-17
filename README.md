@@ -1003,4 +1003,5 @@ If you like this project, please consider giving it a ⭐ on GitHub!
 
 Made with 💚 for Indian Agriculture
 
-</div>
+</div>#   k r u s h i - m a n d i  
+ 
